@@ -1,8 +1,8 @@
 # Gary's Physio Mirror
 
-My school capstone project compares webcam poses with a reference exercise video using MediaPipe and OpenCV. It displays joint angle comparisons and feedback. The scores are a programming demonstration, not medical advice or a clinical assessment.
+My school capstone project compares webcam poses with a reference physical therapy exercise video using MediaPipe and OpenCV. It displays joint angle comparisons and feedback. The scores are a programming demonstration, not medical advice or a clinical assessment.
 
-The reference video is not included in this repository. Before running the app, supply a video you have permission to use, name it `PT_SidewaysLie.mp4`, and put it beside `requirements.txt`. A separate demo video will accompany my portfolio.
+The reference video is not included in this repository. Before running the app, supply a video you have permission to use, name it `PT_SidewaysLie.mp4`, and put it beside `requirements.txt`. A separate demo video will accompany my portfolio whose reference video is from my Physical Therapy clinic.
 
 Use 64-bit Python 3.11. Open PowerShell in this folder, then run:
 
